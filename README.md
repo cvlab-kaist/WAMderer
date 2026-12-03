@@ -14,7 +14,7 @@ Somi Jeong<sup>2,&dagger;</sup>
 <sup>1</sup>KAIST AI &nbsp;&nbsp; <sup>2</sup>NAVER Labs &nbsp;&nbsp; <sup>&dagger;</sup>Co-corresponding authors
 
 <a href="https://cvlab-kaist.github.io/WAMderer/"><img src="https://img.shields.io/badge/Project_Page-WAMderer-7048C8?style=for-the-badge" alt="Project page"></a>
-<img src="https://img.shields.io/badge/Paper-Coming_Soon-B9A6E8?style=for-the-badge" alt="Paper, coming soon">
+<a href="https://arxiv.org/abs/2612.04359"><img src="https://img.shields.io/badge/arXiv-2612.04359-7048C8?style=for-the-badge" alt="arXiv"></a>
 <a href="https://cvlab-kaist.github.io/WAMderer/demo.html"><img src="https://img.shields.io/badge/3D_Demo-Explore-7048C8?style=for-the-badge" alt="3D demo"></a>
 <img src="https://img.shields.io/badge/Code-Coming_Soon-B9A6E8?style=for-the-badge" alt="Code, coming soon">
 
@@ -72,7 +72,7 @@ Ground-truth geometry is used only during training.
 ## 🚀 Release Plan
 
 - [x] Project page and precomputed 3D demo
-- [ ] Paper
+- [x] Paper ([arXiv](https://arxiv.org/abs/2612.04359))
 - [ ] Inference code and pretrained checkpoint
 - [ ] Interactive demo
 - [ ] CARLA traversal dataset and training code
@@ -82,10 +82,10 @@ Ground-truth geometry is used only during training.
 ## 📝 Citation
 
 ```bibtex
-@article{wamderer2027,
+@article{jin2026wamderer,
   title   = {WAMderer: Spatially Grounded World-Action Model for Coherent Traversals},
   author  = {Jin, Siyoon and Chung, Dahyun and Kim, Deokhwa and Kim, Kwonyoung and Kim, Seungryong and Jeong, Somi},
-  journal = {arXiv preprint},
-  year    = {2027}
+  journal = {arXiv preprint arXiv:2612.04359},
+  year    = {2026}
 }
 ```
